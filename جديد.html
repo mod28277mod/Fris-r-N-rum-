@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>frisør Nærum</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #fff;
+        }
+        header {
+            background: url('33114B7A-0641-4AF1-9EDC-E6E256F88B3C.jpeg') no-repeat center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            background: rgba(0,0,0,0.5);
+            padding: 15px 30px;
+            border-radius: 10px;
+        }
+        header p {
+            background: rgba(0,0,0,0.4);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            background: rgba(0,0,0,0.7);
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #e6a84f;
+        }
+        .services {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .service {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        .service h3 {
+            color: #fff;
+        }
+        .service p {
+            color: #e6a84f;
+            font-weight: bold;
+        }
+        .booking form {
+            display: flex;
+            flex-direction: column;
+        }
+        .booking input, .booking textarea {
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        button {
+            background: #e6a84f;
+            color: #000;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.8);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>frisør Nærum</h1>
+    <p>Professionel herreklip i Nærum</p>
+</header>
+
+<section>
+    <h2>Vores Priser</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Herreklip</h3>
+            <p>190 kr</p>
+        </div>
+        <div class="service">
+            <h3>Børneklip<br><small>under 12 år</small></h3>
+            <p>150 kr</p>
+        </div>
+        <div class="service">
+            <h3>Pensionistklip</h3>
+            <p>150 kr</p>
+        </div>
+        <div class="service">
+            <h3>Skæg / Barbering</h3>
+            <p>100 kr</p>
+        </div>
+        <div class="service">
+            <h3>Klip / Skæg</h3>
+            <p>260 kr</p>
+        </div>
+    </div>
+</section>
+
+<section class="booking">
+    <h2>Book din tid</h2>
+    <form action="mailto:barbershop2850@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Dit navn" required>
+        <input type="tel" name="phone" placeholder="Dit telefonnummer" required>
+        <input type="date" name="date" required>
+        <textarea name="message" placeholder="Eventuelle bemærkninger"></textarea>
+        <button type="submit">Send booking</button>
+    </form>
+</section>
+
+<footer>
+    <p>📞 28446749 | 📧 barbershop2850@gmail.com</p>
+    <p>&copy; 2025 frisør Nærum</p>
+</footer>
+
+</body>
+</html>
